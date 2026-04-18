@@ -1,0 +1,25 @@
+data:
+  path: data/creditcard.csv        # Download from: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+  target_column: Class
+  val_size: 0.2
+
+training:
+  use_smote: true
+  n_trials: 50                     # Optuna hyperparameter search trials
+  random_state: 42
+
+mlflow:
+  experiment_name: fraud-detection
+  tracking_uri: http://localhost:5000
+  registered_model_name: fraud-detector
+
+api:
+  host: 0.0.0.0
+  port: 8000
+  workers: 4
+  fraud_threshold: 0.5
+
+monitoring:
+  psi_alert_threshold: 0.2
+  psi_warn_threshold: 0.1
+  drift_check_interval_hours: 6
