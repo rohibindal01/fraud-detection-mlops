@@ -232,9 +232,3 @@ pytest tests/ -v --cov=src --cov-report=html
 - [LightGBM Paper](https://papers.nips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html)
 - [SHAP: A Unified Approach to Explaining Model Predictions](https://arxiv.org/abs/1705.07874)
 - [Evidently AI — ML Monitoring](https://www.evidentlyai.com/)
-
----
-
-## 📄 License
-
-MIT © 2026
